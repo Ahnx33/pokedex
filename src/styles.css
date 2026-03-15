@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: #0a0a0a; }
+  ::-webkit-scrollbar-thumb { background: #cc1010; border-radius: 3px; }
+}
+
+@layer components {
+  .type-badge {
+    @apply inline-block px-2.5 py-0.5 rounded-full text-xs font-mono font-medium uppercase tracking-widest;
+  }
+
+  .poke-card {
+    @apply relative bg-neutral-900 rounded-2xl border border-neutral-800 overflow-hidden
+           transition-all duration-300 cursor-pointer
+           hover:border-pokered-600 hover:shadow-[0_0_24px_-4px_rgba(200,13,13,0.45)]
+           hover:-translate-y-1;
+  }
+
+  .filter-chip {
+    @apply px-3 py-1 rounded-full border text-xs font-mono font-medium uppercase tracking-wider
+           transition-all duration-200 cursor-pointer select-none;
+  }
+
+  .filter-chip-active {
+    @apply bg-pokered-700 border-pokered-500 text-white;
+  }
+
+  .filter-chip-inactive {
+    @apply bg-transparent border-neutral-700 text-neutral-400 hover:border-neutral-400 hover:text-white;
+  }
+}
+
+/* Type color map */
+.type-normal     { background: #A8A77A22; color: #c8c67a; border: 1px solid #A8A77A44; }
+.type-fire       { background: #EE802022; color: #ff9f44; border: 1px solid #EE802044; }
+.type-water      { background: #6890F022; color: #7ba8ff; border: 1px solid #6890F044; }
+.type-electric   { background: #F8D03022; color: #ffe066; border: 1px solid #F8D03044; }
+.type-grass      { background: #78C85022; color: #8ee85a; border: 1px solid #78C85044; }
+.type-ice        { background: #98D8D822; color: #a8f0f0; border: 1px solid #98D8D844; }
+.type-fighting   { background: #C0302822; color: #e86060; border: 1px solid #C0302844; }
+.type-poison     { background: #A0408022; color: #d070c0; border: 1px solid #A0408044; }
+.type-ground     { background: #E0C06822; color: #e8c878; border: 1px solid #E0C06844; }
+.type-flying     { background: #A890F022; color: #c0b0ff; border: 1px solid #A890F044; }
+.type-psychic    { background: #F8507822; color: #ff8098; border: 1px solid #F8507844; }
+.type-bug        { background: #A8B82022; color: #c8d840; border: 1px solid #A8B82044; }
+.type-rock       { background: #B8A03822; color: #d0b840; border: 1px solid #B8A03844; }
+.type-ghost      { background: #70588022; color: #a080c0; border: 1px solid #70588044; }
+.type-dragon     { background: #7038F822; color: #9060ff; border: 1px solid #7038F844; }
+.type-dark       { background: #70584822; color: #a08060; border: 1px solid #70584844; }
+.type-steel      { background: #B8B8D022; color: #d0d0e8; border: 1px solid #B8B8D044; }
+.type-fairy      { background: #D0709022; color: #f0a0c0; border: 1px solid #D0709044; }
